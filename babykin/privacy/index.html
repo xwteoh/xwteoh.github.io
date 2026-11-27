@@ -12,7 +12,7 @@
   <body>
     <main>
       <h1>Privacy</h1>
-      <p class="muted">Last updated 27 November 2026</p>
+      <p class="muted">Last updated 28 November 2026</p>
       <p class="lede">
         Babykin is a baby log that a family shares: parents, the helper, a confinement nanny and grandparents. This
         page says what Babykin keeps, where it's kept, who can see it, how long it's kept, and how to delete it.
@@ -107,8 +107,7 @@
           <li>
             <strong>Alerts</strong> reach your phone through Expo, Apple and Google, so the words of each alert pass
             through them. On an iPhone, a running feed's side and clock go to Apple for the Lock Screen. On Android,
-            Google's Firebase, which carries the alerts, may also register the phone with Google when Babykin opens,
-            even with alerts off.
+            the phone registers with Google's Firebase, which carries the alerts, only once alerts are turned on.
           </li>
           <li>
             <strong>When someone joins without an account</strong>, Cloudflare checks the phone's internet address and
@@ -167,7 +166,10 @@
           <li><strong>A sign-in that's in no family any more</strong>, 30 days.</li>
           <li><strong>The nightly backups</strong>, 30 days.</li>
           <li><strong>The weekly totals</strong>, for good. They hold no names.</li>
-          <li><strong>Supabase's records of sign-ins and requests</strong>, as long as Supabase keeps them.</li>
+          <li>
+            <strong>Supabase's logs of sign-ins and requests</strong>, about a day. The record of each phone's current
+            sign-in lasts until that phone signs out.
+          </li>
           <li>
             <strong>The name and role of someone who leaves</strong>, on what they logged, as long as the log (see
             below).
