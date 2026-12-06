@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Help · Nearglass</title>
+    <meta name="description" content="How to set up your Mac or Windows PC for Nearglass, use it away from home, and get in touch.">
+    <link rel="icon" type="image/svg+xml" href="/nearglass/icon.svg">
+    <link rel="apple-touch-icon" href="/nearglass/apple-touch-icon.png">
+    <link rel="stylesheet" href="/nearglass/site.css">
+  </head>
+  <body>
+    <header class="band">
+      <div class="inner"><a class="mark" href="/nearglass/support/"><img src="/nearglass/icon.svg" alt="">Nearglass</a></div>
+    </header>
+
+    <!-- The setup steps are the app's own guides' words (Set Up a Mac, Set
+         Up a Windows PC, Keep Your Computer Awake, Away From Home): change
+         them there and here together. -->
+    <main class="inner">
+      <h1>Help</h1>
+      <p class="lede">Nearglass lets you use your own Mac and Windows PC from your iPhone and iPad, as if you were sitting in front of them. Nothing to install on your Mac, and no account.</p>
+
+      <h2>Get in touch</h2>
+      <p>Write to <a href="mailto:nearglass.support@gmail.com">nearglass.support@gmail.com</a>. Say which iPhone or iPad you use, which computer you're connecting to, and what happened. A screenshot helps; leave out anything private, and never send a password.</p>
+
+      <h2>Set up a Mac</h2>
+      <p>Nearglass uses Screen Sharing, which is built into your Mac. There's nothing to install.</p>
+      <ol>
+        <li><b>Turn on Screen Sharing.</b> On the Mac, open System Settings → <b>General</b> → <b>Sharing</b> and turn on <b>Screen Sharing</b>. If it says the firewall is blocking it, go to System Settings → <b>Network</b> → <b>Firewall</b> → <b>Options…</b> and turn off <b>Block all incoming connections</b>.</li>
+        <li><b>Only your own account.</b> Click the info button (ⓘ) beside Screen Sharing. Set <b>Allow access for</b> to <b>Only these users</b>, with your own account in the list. Leave <b>VNC viewers may control screen with password</b> off: Nearglass signs in with your Mac's own user name and password.</li>
+        <li><b>Keep it awake.</b> A Mac that's asleep can't answer unless it's set to wake for network access. On a MacBook: System Settings → <b>Battery</b> → <b>Options…</b>: turn on <b>Prevent automatic sleeping on power adapter when the display is off</b>, and set <b>Wake for network access</b> to <b>Always</b>. Keep it plugged in, with its lid open. On an iMac, Mac mini or Mac Studio: System Settings → <b>Energy</b>: turn on <b>Prevent automatic sleeping when the display is off</b>, <b>Wake for network access</b> and <b>Start up automatically after a power failure</b>.</li>
+        <li><b>Add it in Nearglass.</b> On the same Wi-Fi, tap <b>+</b> on Home. Your Mac is listed under On this Wi-Fi: tap it and sign in with your Mac's user name and password.</li>
+      </ol>
+      <p>On Mac computers with Apple silicon, High Performance mode has your Mac draw a display sized for your iPhone or iPad, so text is as sharp as on the Mac itself.</p>
+
+      <h2>Set up a Windows PC</h2>
+      <p>Nearglass uses TightVNC, free software you install once on the PC. It takes about five minutes.</p>
+      <ol>
+        <li><b>Install TightVNC.</b> On the PC, go to <a href="https://www.tightvnc.com/">tightvnc.com</a>, choose <b>Download</b>, and run the installer for 64-bit Windows. Choose <b>Typical</b> and keep the options it ticks: they start TightVNC with Windows, even before anyone signs in, and let it through the firewall.</li>
+        <li><b>Set its password.</b> When the installer asks, type a password twice under <b>Password for Remote Access</b>. Only the first 8 characters count, so use all 8, and never your Windows password. It's the password Nearglass asks for.</li>
+        <li><b>Home network only.</b> In <b>Settings → Network &amp; internet</b>, open your Wi-Fi or Ethernet network and set <b>Network profile type</b> to <b>Private</b>. Then search Start for <b>Allow an app through Windows Firewall</b>, choose <b>Change settings</b>, and for <b>TightVNC Server</b> tick <b>Private</b> and untick <b>Public</b>.</li>
+        <li><b>Keep it awake.</b> A sleeping PC can't answer. In <b>Settings → System → Power</b>, set it never to sleep when plugged in. The screen can still turn off.</li>
+        <li><b>Add it in Nearglass.</b> Tap <b>+</b> on Home. Nearglass looks for PCs on your Wi-Fi; if yours isn't listed, type its name ending in .local, such as gaming-pc.local, or its address. The PC's name is in <b>Settings → System → About</b>.</li>
+      </ol>
+      <p>On a PC, Command on your keyboard works as Ctrl.</p>
+
+      <h2>Away from home</h2>
+      <p>Never open a port on your router for Screen Sharing or TightVNC: anyone on the internet could try your password. Away from home, Nearglass reaches your computers through Tailscale, built into the app and free for personal use. Away From Home is part of Nearglass Pro, which you can try free for 14 days.</p>
+      <ol>
+        <li><b>On your Mac or PC,</b> install Tailscale from <a href="https://tailscale.com/download">tailscale.com/download</a> and sign in. Use the same account on each computer.</li>
+        <li><b>In Nearglass,</b> open Settings → <b>Away From Home</b> and tap <b>Sign In to Tailscale</b>. You sign in on Tailscale's page, so Nearglass never sees your password.</li>
+        <li><b>Check your computers.</b> Away From Home lists each computer you've saved beside its name in Tailscale. Usually there's nothing to choose. Away from home, connecting tries each computer's Tailscale name together with its home address.</li>
+      </ol>
+
+      <h2>Questions</h2>
+
+      <h3>What does it cost?</h3>
+      <p>Nearglass is free for one computer at home. Nearglass Pro adds Away From Home and as many computers as you like. It's paid once, with no subscription, it's shared with Family Sharing, and you can try it free for 14 days, in Settings → <b>Nearglass Pro</b>.</p>
+
+      <h3>I bought Nearglass Pro on another iPhone or iPad.</h3>
+      <p>Open Settings → <b>Nearglass Pro</b> and tap <b>Restore Purchase</b>.</p>
+
+      <h3>My computer says Can't reach.</h3>
+      <p>A computer that's asleep or off can't answer: see Keep it awake above. After a power cut or a restart, type your password at the Mac once; until then nothing can reach it. Away from home, Tailscale needs to be on the computer and signed in.</p>
+
+      <h3>Can I try it without setting up a computer?</h3>
+      <p>Yes. On an empty Home, tap <b>Try the Demo Mac</b>, a practice Mac inside the app. It needs no network, and it's always free.</p>
+
+      <h3>Can I use Nearglass to help someone else with their computer?</h3>
+      <p>No. Nearglass connects only to your own computers: there are no session codes, and no way to let a stranger in.</p>
+
+      <h3>Does Nearglass send anything about me?</h3>
+      <p>Not to us. Nearglass has no account, analytics, ads or tracking, and nothing about you, your computers or your screens is sent to us. The <a href="/nearglass/privacy/">privacy policy</a> says what stays on your device, and what Tailscale receives once you set up Away From Home.</p>
+    </main>
+
+    <footer>
+      <div class="inner">
+        <nav><a href="/nearglass/support/" aria-current="page">Help</a><a href="/nearglass/privacy/">Privacy Policy</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>

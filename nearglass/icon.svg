@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Nearglass's icon for the web pages: nearglass/AppIcon.icon's two
+       layers (the window, and its casement swung open) on the accent. -->
+  <rect width="1024" height="1024" rx="229" fill="#007A87"/>
+  <g transform="translate(514 515) scale(1.08) translate(-514 -515)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="35">
+      <path d="M232 262 C360 254 520 266 650 256"/>
+      <path d="M644 246 C652 400 642 600 650 782"/>
+      <path d="M660 772 C520 778 360 766 226 776"/>
+      <path d="M240 788 C232 620 244 420 236 248"/>
+      <path d="M444 268 C450 450 438 600 446 768"/>
+      <path d="M654 270 C700 252 742 236 794 216"/>
+      <path d="M796 208 C802 420 790 620 798 816"/>
+      <path d="M802 822 C752 806 702 790 660 768"/>
+    </g>
+    <g stroke-width="24">
+      <path d="M296 430 L376 350"/>
+      <path d="M300 520 L398 422"/>
+      <path d="M700 448 L752 400"/>
+    </g>
+  </g>
+</svg>

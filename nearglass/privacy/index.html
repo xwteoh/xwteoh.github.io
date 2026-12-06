@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy · Nearglass</title>
+    <meta name="description" content="What Nearglass keeps on your device, and what it sends, only when you set up Away From Home.">
+    <link rel="icon" type="image/svg+xml" href="/nearglass/icon.svg">
+    <link rel="apple-touch-icon" href="/nearglass/apple-touch-icon.png">
+    <link rel="stylesheet" href="/nearglass/site.css">
+  </head>
+  <body>
+    <header class="band">
+      <div class="inner"><a class="mark" href="/nearglass/support/"><img src="/nearglass/icon.svg" alt="">Nearglass</a></div>
+    </header>
+
+    <!-- docs/privacy.md → Privacy policy, word for word: change it there
+         first. Tools/site-check.py compares them. -->
+    <main class="inner">
+      <h1>Nearglass privacy policy</h1>
+
+      <p>Nearglass connects your iPhone or iPad straight to your own computers. We don't run servers, and Nearglass has no accounts, analytics, ads or tracking. Nothing about you, your computers or your screens is sent to us.</p>
+
+      <h2>What stays on your device</h2>
+      <ul>
+        <li>Your computers' passwords, in this device's Keychain, unlocked with Face ID. They never leave this device, not even in backups. A password goes only to the computer you saved it for, when you sign in.</li>
+        <li>The last screen of each computer, shown on Home. These stay out of backups.</li>
+        <li>The computers you've saved and your settings. Like any app's data, they're in your device's own backups.</li>
+      </ul>
+
+      <p><b>Your screen and what you type</b> travel only between your device and your computer: on your own network at home, and through Tailscale, encrypted, when you're away (below).</p>
+
+      <p><b>The Demo Mac</b>, a practice computer Nearglass draws on your device, runs inside the app and sends nothing.</p>
+
+      <p><b>Nearglass Pro</b> is bought through the App Store. Apple handles the payment, and Nearglass checks the purchase on this device.</p>
+
+      <p><b>Away From Home uses Tailscale.</b> When you tap Sign In to Tailscale, this device joins your Tailscale network. From then on, Tailscale's code in Nearglass sends Tailscale's servers what your devices need to find each other:</p>
+      <ul>
+        <li>this device's keys and a fixed ID;</li>
+        <li>its name ("nearglass-iphone" or "nearglass-ipad");</li>
+        <li>its system ("iOS") and version, and technical details of Tailscale's code, such as its version;</li>
+        <li>its network addresses and conditions, such as how quickly it reaches each of Tailscale's relays.</li>
+      </ul>
+
+      <p>Tailscale keeps these with the Tailscale account you sign in with, and knows when this device is online. Nearglass turns off Tailscale's log upload and leaves out its remote debugging. Your screen and what you type pass through Tailscale's network encrypted, and Tailscale can't read them. Tailscale handles all of this under its own privacy policy: <a href="https://tailscale.com/privacy-policy">https://tailscale.com/privacy-policy</a></p>
+
+      <p>Nearglass contacts Tailscale each time it opens, while Nearglass Pro or its free try lasts, until you choose Sign Out of Tailscale in Away From Home. If the free try ends and you haven't unlocked Nearglass Pro, Nearglass stops Tailscale as soon as no connection is using it, and doesn't start it again until Nearglass Pro returns. This device's Tailscale key stays, so Away From Home works again at once if you unlock Pro. Signing out deletes this device's Tailscale key. To remove the device from your Tailscale network as well, remove it in Tailscale's admin console. If you leave Tailscale's page the first time without signing in, Nearglass stops contacting Tailscale the next time it opens. If you never tap Sign In to Tailscale, Nearglass sends Tailscale nothing. (Sharing Tailscale's download link with Send Link to Your Computer may make iOS load that page for a preview.)</p>
+
+      <p>If Tailscale signs this device out (its key expired, or it was removed in Tailscale's admin console), Nearglass stops contacting Tailscale from the next time it opens, until you choose Sign In to Tailscale Again. Turn Off Away From Home, offered then too, deletes this device's Tailscale key.</p>
+
+      <p>Questions about this policy: write to <a href="mailto:nearglass.support@gmail.com">nearglass.support@gmail.com</a>.</p>
+
+      <p>If this policy changes, this page will say what changed and when.</p>
+
+      <p class="effective"><i>Effective: 6 December 2026</i></p>
+    </main>
+
+    <footer>
+      <div class="inner">
+        <nav><a href="/nearglass/support/">Help</a><a href="/nearglass/privacy/" aria-current="page">Privacy Policy</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>

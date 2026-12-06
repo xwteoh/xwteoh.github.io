@@ -1,0 +1,151 @@
+/* Nearglass's two web pages, Help and the privacy policy (NEAR-64).
+   The app's look: system fonts, one accent (#007A87, #5AC8D8 in the dark),
+   light and dark. The band at the top is the App Store screenshots' ground,
+   the Demo Mac's wallpaper. No scripts, no fonts or files from elsewhere. */
+
+:root {
+  color-scheme: light dark;
+  --casement: #0E5F68;
+  --ink: #2C3440;
+  --bg: #FFFFFF;
+  --text: #1D1D1F;
+  --secondary: #5E5E63;
+  --accent: #007A87;
+  --rule: #E3E3E8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --text: #F5F5F7;
+    --secondary: #A1A1A6;
+    --accent: #5AC8D8;
+    --rule: #2C2C2E;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.inner {
+  max-width: 41rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.band {
+  background: linear-gradient(180deg, var(--casement) 0%, var(--ink) 100%);
+  padding: 1.25rem 0;
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #FFFFFF;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.mark img {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.65rem;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+/* main.inner, not main: .inner's own padding would win over a bare main. */
+main.inner {
+  padding-top: 2.75rem;
+  padding-bottom: 3rem;
+}
+
+h1 {
+  font-size: 2.125rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+
+.lede {
+  font-size: 1.25rem;
+  line-height: 1.45;
+  color: var(--secondary);
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.375rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+  margin: 2.75rem 0 0.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+
+h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin: 1.75rem 0 0.25rem;
+}
+
+p, ul, ol { margin: 0 0 1rem; }
+
+ul, ol { padding-left: 1.4rem; }
+
+li { margin-bottom: 0.6rem; }
+
+li::marker { color: var(--secondary); }
+
+ol > li::marker { font-weight: 600; color: var(--accent); }
+
+b { font-weight: 600; }
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.mark:focus-visible { outline-color: #FFFFFF; }
+
+.effective {
+  color: var(--secondary);
+  margin-top: 2rem;
+}
+
+footer {
+  border-top: 1px solid var(--rule);
+  padding: 1.5rem 0 3rem;
+  color: var(--secondary);
+  font-size: 0.9375rem;
+}
+
+footer nav {
+  display: flex;
+  gap: 1.5rem;
+}
